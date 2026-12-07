@@ -7,38 +7,24 @@
     .bio { font: 400 13.5px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; fill: #8b949e; }
     .outline { fill: #58a6ff; fill-opacity: 0.04; stroke: #30363d; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
     .sulcus { fill: none; stroke: #30363d; stroke-width: 1.05; stroke-linecap: round; opacity: 0.65; }
-    .base-edge { fill: none; stroke: #30363d; stroke-width: 1.1; opacity: 0.55; }
+    .base-edge { fill: none; stroke: #30363d; stroke-width: 1.05; opacity: 0.5; }
     .base-node { fill: #30363d; }
 
-    .net-fpn { opacity: 0; animation: phase1 12s ease-in-out infinite; }
-    .net-lang { opacity: 0; animation: phase2 12s ease-in-out infinite; }
-    .net-vis { opacity: 0; animation: phase3 12s ease-in-out infinite; }
+    .net-1 { opacity: 0; animation: p1 20s ease-in-out infinite; }
+    .net-2 { opacity: 0; animation: p2 20s ease-in-out infinite; }
+    .net-3 { opacity: 0; animation: p3 20s ease-in-out infinite; }
+    .net-4 { opacity: 0; animation: p4 20s ease-in-out infinite; }
+    .net-5 { opacity: 0; animation: p5 20s ease-in-out infinite; }
 
-    .tract-fpn { fill: none; stroke: #58a6ff; stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 6 12; animation: flow 1.8s linear infinite; }
-    .tract-lang { fill: none; stroke: #a371f7; stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 6 12; animation: flow 1.8s linear infinite; }
-    .tract-vis { fill: none; stroke: #3fb950; stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 6 12; animation: flow 1.8s linear infinite; }
-
-    .node-fpn { fill: #58a6ff; }
-    .node-lang { fill: #a371f7; }
-    .node-vis { fill: #3fb950; }
+    .tract { fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 6 12; animation: flow 1.8s linear infinite; }
     .tag { font: 500 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; text-anchor: middle; letter-spacing: 0.4px; }
 
     @keyframes flow { to { stroke-dashoffset: -36; } }
-    @keyframes phase1 {
-      0%, 4% { opacity: 0; }
-      10%, 27% { opacity: 1; }
-      33%, 100% { opacity: 0; }
-    }
-    @keyframes phase2 {
-      0%, 35% { opacity: 0; }
-      42%, 60% { opacity: 1; }
-      66%, 100% { opacity: 0; }
-    }
-    @keyframes phase3 {
-      0%, 68% { opacity: 0; }
-      75%, 93% { opacity: 1; }
-      99%, 100% { opacity: 0; }
-    }
+    @keyframes p1 { 0%, 2% { opacity: 0; } 6%, 16% { opacity: 1; } 20%, 100% { opacity: 0; } }
+    @keyframes p2 { 0%, 21% { opacity: 0; } 26%, 36% { opacity: 1; } 40%, 100% { opacity: 0; } }
+    @keyframes p3 { 0%, 41% { opacity: 0; } 46%, 56% { opacity: 1; } 60%, 100% { opacity: 0; } }
+    @keyframes p4 { 0%, 61% { opacity: 0; } 66%, 76% { opacity: 1; } 80%, 100% { opacity: 0; } }
+    @keyframes p5 { 0%, 81% { opacity: 0; } 86%, 96% { opacity: 1; } 99%, 100% { opacity: 0; } }
   </style>
 
   <rect x="1" y="1" width="838" height="182" rx="14" class="bg" />
@@ -53,40 +39,64 @@
     <path class="sulcus" d="M 98,68 C 116,67 132,62 144,53" />
 
     <path class="base-edge" d="M 66,28 Q 98,24 130,36" />
-    <path class="base-edge" d="M 74,72 Q 102,42 136,66" />
+    <path class="base-edge" d="M 74,72 Q 102,40 136,66" />
     <path class="base-edge" d="M 28,58 Q 44,38 66,28" />
     <path class="base-edge" d="M 28,58 Q 62,82 102,82" />
-    <circle cx="28" cy="58" r="3.5" class="base-node" />
-    <circle cx="66" cy="28" r="3.5" class="base-node" />
-    <circle cx="74" cy="72" r="3.5" class="base-node" />
-    <circle cx="102" cy="82" r="3.5" class="base-node" />
-    <circle cx="130" cy="36" r="3.5" class="base-node" />
-    <circle cx="136" cy="66" r="3.5" class="base-node" />
+    <path class="base-edge" d="M 58,46 Q 102,32 146,46" />
+    <path class="base-edge" d="M 110,34 Q 116,48 114,62" />
+    <circle cx="28" cy="58" r="3" class="base-node" />
+    <circle cx="58" cy="46" r="3" class="base-node" />
+    <circle cx="66" cy="28" r="3" class="base-node" />
+    <circle cx="74" cy="72" r="3" class="base-node" />
+    <circle cx="102" cy="82" r="3" class="base-node" />
+    <circle cx="110" cy="34" r="3" class="base-node" />
+    <circle cx="114" cy="62" r="3" class="base-node" />
+    <circle cx="130" cy="36" r="3" class="base-node" />
+    <circle cx="136" cy="66" r="3" class="base-node" />
+    <circle cx="146" cy="46" r="3" class="base-node" />
 
-    <g class="net-fpn">
-      <path class="tract-fpn" d="M 66,28 Q 98,24 130,36" />
-      <path class="tract-fpn" d="M 130,36 Q 112,50 96,46" />
-      <circle cx="66" cy="28" r="5" class="node-fpn" />
-      <circle cx="96" cy="46" r="4" class="node-fpn" />
-      <circle cx="130" cy="36" r="5.5" class="node-fpn" />
+    <g class="net-1">
+      <path class="tract" stroke="#58a6ff" d="M 66,28 Q 98,24 130,36" />
+      <path class="tract" stroke="#58a6ff" d="M 130,36 Q 112,50 96,46" />
+      <circle cx="66" cy="28" r="5" fill="#58a6ff" />
+      <circle cx="96" cy="46" r="4" fill="#58a6ff" />
+      <circle cx="130" cy="36" r="5.5" fill="#58a6ff" />
       <text x="90" y="144" class="tag" fill="#58a6ff">FPN · Executive</text>
     </g>
 
-    <g class="net-lang">
-      <path class="tract-lang" d="M 74,72 Q 102,40 136,66" />
-      <circle cx="74" cy="72" r="5.2" class="node-lang" />
-      <circle cx="104" cy="53" r="3.8" class="node-lang" />
-      <circle cx="136" cy="66" r="5.2" class="node-lang" />
+    <g class="net-2">
+      <path class="tract" stroke="#a371f7" d="M 74,72 Q 102,40 136,66" />
+      <circle cx="74" cy="72" r="5.2" fill="#a371f7" />
+      <circle cx="104" cy="53" r="3.8" fill="#a371f7" />
+      <circle cx="136" cy="66" r="5.2" fill="#a371f7" />
       <text x="90" y="144" class="tag" fill="#a371f7">Arcuate · Language</text>
     </g>
 
-    <g class="net-vis">
-      <path class="tract-vis" d="M 28,58 Q 44,38 66,28" />
-      <path class="tract-vis" d="M 28,58 Q 62,82 102,82" />
-      <circle cx="28" cy="58" r="5.5" class="node-vis" />
-      <circle cx="66" cy="28" r="4.5" class="node-vis" />
-      <circle cx="102" cy="82" r="4.5" class="node-vis" />
+    <g class="net-3">
+      <path class="tract" stroke="#3fb950" d="M 28,58 Q 44,38 66,28" />
+      <path class="tract" stroke="#3fb950" d="M 28,58 Q 62,82 102,82" />
+      <circle cx="28" cy="58" r="5.5" fill="#3fb950" />
+      <circle cx="66" cy="28" r="4.5" fill="#3fb950" />
+      <circle cx="102" cy="82" r="4.5" fill="#3fb950" />
       <text x="90" y="144" class="tag" fill="#3fb950">V1 → Dorsal / Ventral</text>
+    </g>
+
+    <g class="net-4">
+      <path class="tract" stroke="#d29922" d="M 58,46 Q 102,30 146,46" />
+      <path class="tract" stroke="#d29922" d="M 58,46 Q 52,58 56,66" />
+      <circle cx="58" cy="46" r="5.2" fill="#d29922" />
+      <circle cx="56" cy="66" r="4" fill="#d29922" />
+      <circle cx="146" cy="46" r="5.2" fill="#d29922" />
+      <text x="90" y="144" class="tag" fill="#d29922">DMN · Default Mode</text>
+    </g>
+
+    <g class="net-5">
+      <path class="tract" stroke="#f778ba" d="M 114,62 Q 120,48 110,34" />
+      <path class="tract" stroke="#f778ba" d="M 114,62 Q 130,54 136,56" />
+      <circle cx="114" cy="62" r="5.5" fill="#f778ba" />
+      <circle cx="110" cy="34" r="5" fill="#f778ba" />
+      <circle cx="136" cy="56" r="3.8" fill="#f778ba" />
+      <text x="90" y="144" class="tag" fill="#f778ba">SN · Salience</text>
     </g>
   </g>
 </svg>
