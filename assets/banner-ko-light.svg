@@ -1,33 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 184" width="840" height="184" role="img" aria-label="안주강 — 심리학, 인지과학">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-label="안주강 — 심리학, 인지과학 128노드 뇌 네트워크">
   <defs>
-    <radialGradient id="cortexLightKo" cx="56%" cy="38%" r="60%">
+    <radialGradient id="cg_ko_light" cx="54%" cy="38%" r="58%">
       <stop offset="0%" stop-color="#0969da" stop-opacity="0.11" />
-      <stop offset="65%" stop-color="#54aeff" stop-opacity="0.04" />
+      <stop offset="65%" stop-color="#0969da" stop-opacity="0.04" />
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0.01" />
     </radialGradient>
-    <radialGradient id="cerebLightKo" cx="50%" cy="40%" r="60%">
-      <stop offset="0%" stop-color="#0969da" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#f6f8fa" stop-opacity="0.02" />
+    <radialGradient id="cb_ko_light" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.01" />
     </radialGradient>
   </defs>
   <style>
     .bg { fill: #ffffff; stroke: #d0d7de; stroke-width: 1.2; }
-    .kicker { font: 600 11.5px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; fill: #0969da; letter-spacing: 0.8px; }
-    .name { font: 700 28px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; fill: #1f2328; }
+    .kicker { font: 600 12px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; fill: #0969da; letter-spacing: 0.8px; }
+    .name { font: 700 31px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; fill: #1f2328; }
     .handle { font: 400 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #656d76; }
-    .bio { font: 400 13.5px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; fill: #59636e; }
+    .bio { font: 400 14px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; fill: #59636e; }
 
-    .back-hemi { fill: #f6f8fa; stroke: #d8dee4; stroke-width: 1.1; opacity: 0.9; }
-    .cortex { fill: url(#cortexLightKo); stroke: #b6c0ca; stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round; }
-    .cerebellum { fill: url(#cerebLightKo); stroke: #b6c0ca; stroke-width: 1.2; }
-    .stem { fill: #f6f8fa; stroke: #c5cfd8; stroke-width: 1.15; }
-    .sulcus { fill: none; stroke: #c5cfd8; stroke-width: 1.05; stroke-linecap: round; opacity: 0.9; }
-    .folia { fill: none; stroke: #c5cfd8; stroke-width: 0.85; stroke-linecap: round; opacity: 0.8; }
+    .back-hemi { fill: #f6f8fa; stroke: #d8dee4; stroke-width: 1.2; opacity: 0.9; }
+    .cortex { fill: url(#cg_ko_light); stroke: #b6c0ca; stroke-width: 1.45; stroke-linecap: round; stroke-linejoin: round; }
+    .cerebellum { fill: url(#cb_ko_light); stroke: #b6c0ca; stroke-width: 1.25; }
+    .stem { fill: #f6f8fa; stroke: #c5cfd8; stroke-width: 1.2; }
+    .sulcus { fill: none; stroke: #c5cfd8; stroke-width: 1.1; stroke-linecap: round; opacity: 0.85; }
+    .folia { fill: none; stroke: #c5cfd8; stroke-width: 0.9; stroke-linecap: round; opacity: 0.75; }
 
-    .mesh-deep { fill: none; stroke: #e1e6ec; stroke-width: 0.8; }
-    .mesh { fill: none; stroke: #d0d7de; stroke-width: 0.9; opacity: 0.8; }
-    .node-deep { fill: #c5cfd8; opacity: 0.7; }
-    .node-rest { fill: #9ba5b0; opacity: 0.85; }
+    .mesh { fill: none; stroke: #cfd7df; stroke-width: 0.7; opacity: 0.65; }
+    .nodes { fill: #8c959f; }
 
     .net-1 { opacity: 0; animation: p1 20s ease-in-out infinite; }
     .net-2 { opacity: 0; animation: p2 20s ease-in-out infinite; }
@@ -35,12 +33,12 @@
     .net-4 { opacity: 0; animation: p4 20s ease-in-out infinite; }
     .net-5 { opacity: 0; animation: p5 20s ease-in-out infinite; }
 
-    .tract { fill: none; stroke-width: 2; stroke-linecap: round; stroke-dasharray: 5 11; animation: flow 1.7s linear infinite; }
-    .tract-sub { fill: none; stroke-width: 1.35; stroke-linecap: round; stroke-dasharray: 3 10; opacity: 0.8; animation: flow 2.2s linear infinite; }
-    .halo { fill: none; stroke-width: 1.2; opacity: 0.4; }
-    .tag { font: 500 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; text-anchor: middle; letter-spacing: 0.4px; }
+    .tract { fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 6 12; animation: flow 1.7s linear infinite; }
+    .tract-sub { fill: none; stroke-width: 1.4; stroke-linecap: round; stroke-dasharray: 3 10; opacity: 0.82; animation: flow 2.2s linear infinite; }
+    .halo { fill: none; stroke-width: 1.3; opacity: 0.45; }
+    .tag { font: 500 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; text-anchor: middle; letter-spacing: 0.4px; }
 
-    @keyframes flow { to { stroke-dashoffset: -32; } }
+    @keyframes flow { to { stroke-dashoffset: -36; } }
     @keyframes p1 { 0%, 2% { opacity: 0; } 6%, 16% { opacity: 1; } 20%, 100% { opacity: 0; } }
     @keyframes p2 { 0%, 21% { opacity: 0; } 26%, 36% { opacity: 1; } 40%, 100% { opacity: 0; } }
     @keyframes p3 { 0%, 41% { opacity: 0; } 46%, 56% { opacity: 1; } 60%, 100% { opacity: 0; } }
@@ -48,180 +46,487 @@
     @keyframes p5 { 0%, 81% { opacity: 0; } 86%, 96% { opacity: 1; } 99%, 100% { opacity: 0; } }
   </style>
 
-  <rect x="1" y="1" width="838" height="182" rx="14" class="bg" />
+  <rect x="1" y="1" width="838" height="238" rx="14" class="bg" />
 
-  <text x="44" y="60" class="kicker">심리학 · 인지과학</text>
-  <text x="44" y="104" class="name">안주강 <tspan dx="6" class="handle">@JuKang80</tspan></text>
-  <text x="44" y="140" class="bio">연구 일상에서 매일 쓰는 도구와 AI 네이티브 워크플로우를 만듭니다.</text>
+  <!-- Editorial Left -->
+  <text x="48" y="76" class="kicker">심리학 · 인지과학</text>
+  <text x="48" y="122" class="name">안주강 <tspan dx="6" class="handle">@JuKang80</tspan></text>
+  <text x="48" y="158" class="bio">연구 일상에서 매일 쓰는 도구와</text>
+  <text x="48" y="180" class="bio">AI 네이티브 워크플로우를 만듭니다.</text>
 
-  <g transform="translate(614, 15)">
-    <path class="back-hemi" d="M 38,84 C 14,76 8,50 22,28 C 36,8 66,2 98,5 C 130,8 158,24 164,48 C 169,66 156,82 138,85 C 122,88 108,82 96,86 Z" />
-    <path class="stem" d="M 76,94 C 78,104 75,116 70,124 L 84,124 C 89,115 92,104 94,92 Z" />
-    <path class="cerebellum" d="M 38,88 C 32,102 44,116 62,114 C 74,113 80,104 78,94 C 66,92 50,92 38,88 Z" />
-    <path class="folia" d="M 42,96 C 52,99 64,99 74,97" />
-    <path class="folia" d="M 41,103 C 52,106 64,106 74,103" />
-    <path class="folia" d="M 47,109 C 56,111 64,111 70,109" />
-    <path class="cortex" d="M 34,88 C 16,80 10,58 20,38 C 28,22 46,12 68,10 C 86,8 106,10 124,16 C 144,23 160,38 164,56 C 167,70 158,84 142,88 C 128,91 116,88 104,92 C 92,96 80,96 68,94 C 54,92 44,92 34,88 Z" />
+  <!-- Large 2.5D 128-Node Cortical Connectome Right -->
+  <g transform="translate(534, 18)">
+    <!-- Back hemisphere (2.5D volumetric offset) -->
+    <path class="back-hemi" d="M 54,126 C 18,114 8,74 30,40 C 52,10 98,2 146,6 C 194,10 238,34 248,70 C 254,98 236,122 208,128 C 184,132 162,124 144,130 Z" />
 
-    <path class="sulcus" d="M 88,12 C 83,26 85,40 94,54" />
-    <path class="sulcus" d="M 96,68 C 114,67 132,61 148,50" />
-    <path class="sulcus" d="M 62,13 C 56,28 58,42 68,54" />
-    <path class="sulcus" d="M 114,17 C 112,30 118,40 132,46" />
-    <path class="sulcus" d="M 134,26 C 136,36 144,42 154,44" />
-    <path class="sulcus" d="M 36,42 C 48,46 56,56 54,70" />
-    <path class="sulcus" d="M 70,74 C 84,78 100,79 118,76" />
-    <path class="sulcus" d="M 28,64 C 38,68 46,74 52,82" />
+    <!-- Brainstem -->
+    <path class="stem" d="M 114,140 C 117,155 113,172 106,184 L 128,184 C 135,170 139,154 142,138 Z" />
 
-    <g class="mesh-deep">
-      <line x1="26" y1="54" x2="54" y2="28" />
-      <line x1="54" y1="28" x2="86" y2="20" />
-      <line x1="86" y1="20" x2="118" y2="26" />
-      <line x1="118" y1="26" x2="148" y2="42" />
-      <line x1="40" y1="74" x2="72" y2="62" />
-      <line x1="72" y1="62" x2="108" y2="54" />
-      <line x1="108" y1="54" x2="144" y2="68" />
-      <line x1="58" y1="102" x2="78" y2="86" />
-      <line x1="58" y1="102" x2="40" y2="74" />
-    </g>
+    <!-- Cerebellum + folia -->
+    <path class="cerebellum" d="M 54,136 C 46,156 62,176 90,174 C 110,172 120,158 116,142 C 98,140 72,140 54,136 Z" />
+    <path class="folia" d="M 60,147 C 76,151 94,151 110,148" />
+    <path class="folia" d="M 58,156 C 76,160 94,160 110,156" />
+    <path class="folia" d="M 66,164 C 82,167 96,167 104,164" />
 
+    <!-- Front hemisphere cortex -->
+    <path class="cortex" d="M 46,134 C 20,122 10,88 24,56 C 36,30 66,16 100,12 C 130,9 162,12 190,22 C 220,33 244,56 250,84 C 254,106 240,128 216,134 C 194,139 176,134 156,140 C 138,145 120,145 100,142 C 78,139 62,139 46,134 Z" />
+
+    <!-- Major cortical sulci -->
+    <path class="sulcus" d="M 134,15 C 126,38 130,60 144,82" />
+    <path class="sulcus" d="M 146,104 C 174,102 202,92 226,76" />
+    <path class="sulcus" d="M 94,18 C 84,40 88,62 104,82" />
+    <path class="sulcus" d="M 174,24 C 170,44 180,60 202,70" />
+    <path class="sulcus" d="M 206,38 C 208,54 220,64 236,68" />
+    <path class="sulcus" d="M 54,62 C 72,68 84,84 82,106" />
+    <path class="sulcus" d="M 106,112 C 128,118 152,120 180,115" />
+    <path class="sulcus" d="M 40,96 C 56,102 68,112 78,124" />
+
+    <!-- 128-node structural connectome mesh -->
     <g class="mesh">
-      <line x1="24" y1="58" x2="40" y2="38" />
-      <line x1="24" y1="58" x2="44" y2="78" />
-      <line x1="24" y1="58" x2="56" y2="54" />
-      <line x1="40" y1="38" x2="66" y2="24" />
-      <line x1="40" y1="38" x2="56" y2="54" />
-      <line x1="56" y1="54" x2="66" y2="24" />
-      <line x1="56" y1="54" x2="76" y2="46" />
-      <line x1="56" y1="54" x2="74" y2="72" />
-      <line x1="44" y1="78" x2="74" y2="72" />
-      <line x1="44" y1="78" x2="62" y2="88" />
-      <line x1="66" y1="24" x2="96" y2="22" />
-      <line x1="66" y1="24" x2="76" y2="46" />
-      <line x1="96" y1="22" x2="126" y2="30" />
-      <line x1="96" y1="22" x2="108" y2="40" />
-      <line x1="76" y1="46" x2="108" y2="40" />
-      <line x1="76" y1="46" x2="94" y2="60" />
-      <line x1="76" y1="46" x2="74" y2="72" />
-      <line x1="74" y1="72" x2="94" y2="60" />
-      <line x1="74" y1="72" x2="98" y2="82" />
-      <line x1="62" y1="88" x2="98" y2="82" />
-      <line x1="108" y1="40" x2="126" y2="30" />
-      <line x1="108" y1="40" x2="136" y2="44" />
-      <line x1="108" y1="40" x2="116" y2="62" />
-      <line x1="126" y1="30" x2="148" y2="44" />
-      <line x1="136" y1="44" x2="154" y2="58" />
-      <line x1="148" y1="44" x2="154" y2="58" />
-      <line x1="116" y1="62" x2="138" y2="68" />
-      <line x1="116" y1="62" x2="98" y2="82" />
-      <line x1="116" y1="62" x2="94" y2="60" />
-      <line x1="138" y1="68" x2="154" y2="58" />
-      <line x1="138" y1="68" x2="124" y2="82" />
-      <line x1="98" y1="82" x2="124" y2="82" />
+      <line x1="44.9" y1="77.3" x2="58.6" y2="81.8" />
+      <line x1="44.9" y1="77.3" x2="34.2" y2="87.9" />
+      <line x1="44.9" y1="77.3" x2="54.9" y2="67.6" />
+      <line x1="44.9" y1="77.3" x2="39.9" y2="66.1" />
+      <line x1="133.7" y1="120.9" x2="119.6" y2="115.4" />
+      <line x1="133.7" y1="120.9" x2="149.2" y2="129.7" />
+      <line x1="133.7" y1="120.9" x2="135.1" y2="136.5" />
+      <line x1="133.7" y1="120.9" x2="136.9" y2="109.1" />
+      <line x1="41.2" y1="43.2" x2="53.0" y2="54.2" />
+      <line x1="41.2" y1="43.2" x2="29.6" y2="58.3" />
+      <line x1="41.2" y1="43.2" x2="44.7" y2="31.3" />
+      <line x1="41.2" y1="43.2" x2="56.6" y2="38.0" />
+      <line x1="153.8" y1="83.9" x2="141.3" y2="84.3" />
+      <line x1="153.8" y1="83.9" x2="149.2" y2="70.3" />
+      <line x1="153.8" y1="83.9" x2="146.4" y2="95.9" />
+      <line x1="195.0" y1="82.8" x2="194.3" y2="66.7" />
+      <line x1="195.0" y1="82.8" x2="209.8" y2="87.1" />
+      <line x1="195.0" y1="82.8" x2="183.1" y2="77.8" />
+      <line x1="195.0" y1="82.8" x2="184.5" y2="92.4" />
+      <line x1="183.1" y1="109.7" x2="172.9" y2="98.9" />
+      <line x1="183.1" y1="109.7" x2="198.0" y2="113.2" />
+      <line x1="183.1" y1="109.7" x2="195.6" y2="100.8" />
+      <line x1="72.2" y1="90.9" x2="60.6" y2="102.7" />
+      <line x1="72.2" y1="90.9" x2="58.6" y2="81.8" />
+      <line x1="72.2" y1="90.9" x2="78.0" y2="103.7" />
+      <line x1="43.0" y1="115.6" x2="42.8" y2="103.4" />
+      <line x1="43.0" y1="115.6" x2="52.8" y2="125.0" />
+      <line x1="43.0" y1="115.6" x2="22.9" y2="114.7" />
+      <line x1="43.0" y1="115.6" x2="61.2" y2="115.6" />
+      <line x1="43.0" y1="115.6" x2="33.7" y2="123.8" />
+      <line x1="119.6" y1="115.4" x2="120.4" y2="133.8" />
+      <line x1="119.6" y1="115.4" x2="111.0" y2="125.6" />
+      <line x1="119.6" y1="115.4" x2="119.0" y2="102.4" />
+      <line x1="172.9" y1="98.9" x2="173.0" y2="86.3" />
+      <line x1="172.9" y1="98.9" x2="159.4" y2="100.9" />
+      <line x1="172.9" y1="98.9" x2="184.5" y2="92.4" />
+      <line x1="65.5" y1="46.7" x2="68.7" y2="31.7" />
+      <line x1="65.5" y1="46.7" x2="53.0" y2="54.2" />
+      <line x1="65.5" y1="46.7" x2="75.0" y2="56.7" />
+      <line x1="65.5" y1="46.7" x2="80.5" y2="42.7" />
+      <line x1="65.5" y1="46.7" x2="56.6" y2="38.0" />
+      <line x1="134.1" y1="25.3" x2="148.5" y2="19.0" />
+      <line x1="134.1" y1="25.3" x2="123.4" y2="17.3" />
+      <line x1="134.1" y1="25.3" x2="122.9" y2="31.8" />
+      <line x1="94.9" y1="84.0" x2="84.0" y2="71.8" />
+      <line x1="94.9" y1="84.0" x2="108.4" y2="78.7" />
+      <line x1="94.9" y1="84.0" x2="91.5" y2="98.9" />
+      <line x1="84.0" y1="71.8" x2="66.7" y2="72.4" />
+      <line x1="84.0" y1="71.8" x2="99.7" y2="66.0" />
+      <line x1="216.1" y1="101.9" x2="223.0" y2="117.4" />
+      <line x1="216.1" y1="101.9" x2="237.3" y2="98.9" />
+      <line x1="216.1" y1="101.9" x2="209.8" y2="87.1" />
+      <line x1="216.1" y1="101.9" x2="211.0" y2="113.6" />
+      <line x1="148.5" y1="19.0" x2="171.3" y2="24.5" />
+      <line x1="148.5" y1="19.0" x2="155.9" y2="31.4" />
+      <line x1="178.7" y1="60.4" x2="164.3" y2="58.4" />
+      <line x1="178.7" y1="60.4" x2="172.5" y2="71.6" />
+      <line x1="178.7" y1="60.4" x2="176.0" y2="46.5" />
+      <line x1="113.4" y1="64.7" x2="115.9" y2="51.9" />
+      <line x1="113.4" y1="64.7" x2="121.6" y2="79.8" />
+      <line x1="113.4" y1="64.7" x2="99.7" y2="66.0" />
+      <line x1="113.4" y1="64.7" x2="125.3" y2="61.8" />
+      <line x1="227.3" y1="74.5" x2="232.4" y2="85.7" />
+      <line x1="227.3" y1="74.5" x2="229.6" y2="58.7" />
+      <line x1="227.3" y1="74.5" x2="240.6" y2="75.1" />
+      <line x1="68.7" y1="31.7" x2="78.8" y2="20.0" />
+      <line x1="68.7" y1="31.7" x2="56.6" y2="38.0" />
+      <line x1="68.7" y1="31.7" x2="59.5" y2="22.4" />
+      <line x1="29.0" y1="102.0" x2="42.8" y2="103.4" />
+      <line x1="29.0" y1="102.0" x2="22.9" y2="114.7" />
+      <line x1="29.0" y1="102.0" x2="34.2" y2="87.9" />
+      <line x1="29.0" y1="102.0" x2="19.1" y2="94.6" />
+      <line x1="127.0" y1="43.9" x2="115.9" y2="51.9" />
+      <line x1="127.0" y1="43.9" x2="141.5" y2="41.6" />
+      <line x1="127.0" y1="43.9" x2="122.9" y2="31.8" />
+      <line x1="141.3" y1="84.3" x2="131.6" y2="96.8" />
+      <line x1="141.3" y1="84.3" x2="146.4" y2="95.9" />
+      <line x1="115.9" y1="51.9" x2="108.2" y2="39.9" />
+      <line x1="115.9" y1="51.9" x2="125.3" y2="61.8" />
+      <line x1="78.8" y1="20.0" x2="91.7" y2="30.8" />
+      <line x1="78.8" y1="20.0" x2="59.5" y2="22.4" />
+      <line x1="121.6" y1="79.8" x2="108.4" y2="78.7" />
+      <line x1="121.6" y1="79.8" x2="110.8" y2="93.3" />
+      <line x1="223.0" y1="117.4" x2="236.6" y2="118.8" />
+      <line x1="223.0" y1="117.4" x2="212.8" y2="129.1" />
+      <line x1="223.0" y1="117.4" x2="211.0" y2="113.6" />
+      <line x1="89.6" y1="127.9" x2="97.9" y2="109.9" />
+      <line x1="89.6" y1="127.9" x2="80.6" y2="118.2" />
+      <line x1="89.6" y1="127.9" x2="101.7" y2="136.3" />
+      <line x1="89.6" y1="127.9" x2="82.5" y2="138.0" />
+      <line x1="120.4" y1="133.8" x2="111.0" y2="125.6" />
+      <line x1="120.4" y1="133.8" x2="135.1" y2="136.5" />
+      <line x1="236.6" y1="118.8" x2="237.3" y2="98.9" />
+      <line x1="236.6" y1="118.8" x2="212.8" y2="129.1" />
+      <line x1="149.2" y1="129.7" x2="149.8" y2="109.9" />
+      <line x1="149.2" y1="129.7" x2="169.1" y2="130.1" />
+      <line x1="149.2" y1="129.7" x2="135.1" y2="136.5" />
+      <line x1="187.9" y1="132.7" x2="169.1" y2="130.1" />
+      <line x1="187.9" y1="132.7" x2="198.0" y2="113.2" />
+      <line x1="187.9" y1="132.7" x2="200.4" y2="126.9" />
+      <line x1="53.0" y1="54.2" x2="54.9" y2="67.6" />
+      <line x1="149.8" y1="109.9" x2="163.2" y2="115.4" />
+      <line x1="149.8" y1="109.9" x2="159.4" y2="100.9" />
+      <line x1="149.8" y1="109.9" x2="146.4" y2="95.9" />
+      <line x1="149.8" y1="109.9" x2="136.9" y2="109.1" />
+      <line x1="180.8" y1="32.5" x2="171.3" y2="24.5" />
+      <line x1="180.8" y1="32.5" x2="188.2" y2="43.6" />
+      <line x1="180.8" y1="32.5" x2="176.0" y2="46.5" />
+      <line x1="169.1" y1="130.1" x2="163.2" y2="115.4" />
+      <line x1="29.6" y1="58.3" x2="18.5" y2="65.2" />
+      <line x1="29.6" y1="58.3" x2="39.9" y2="66.1" />
+      <line x1="97.9" y1="109.9" x2="80.6" y2="118.2" />
+      <line x1="97.9" y1="109.9" x2="91.5" y2="98.9" />
+      <line x1="23.8" y1="78.3" x2="34.2" y2="87.9" />
+      <line x1="23.8" y1="78.3" x2="19.1" y2="94.6" />
+      <line x1="23.8" y1="78.3" x2="18.5" y2="65.2" />
+      <line x1="92.1" y1="53.0" x2="75.0" y2="56.7" />
+      <line x1="92.1" y1="53.0" x2="80.5" y2="42.7" />
+      <line x1="92.1" y1="53.0" x2="99.7" y2="66.0" />
+      <line x1="91.7" y1="30.8" x2="80.5" y2="42.7" />
+      <line x1="91.7" y1="30.8" x2="100.0" y2="21.1" />
+      <line x1="232.4" y1="85.7" x2="237.3" y2="98.9" />
+      <line x1="232.4" y1="85.7" x2="240.6" y2="75.1" />
+      <line x1="199.9" y1="34.8" x2="188.2" y2="43.6" />
+      <line x1="199.9" y1="34.8" x2="201.8" y2="47.4" />
+      <line x1="199.9" y1="34.8" x2="215.0" y2="40.9" />
+      <line x1="135.4" y1="68.9" x2="140.5" y2="57.8" />
+      <line x1="135.4" y1="68.9" x2="149.2" y2="70.3" />
+      <line x1="135.4" y1="68.9" x2="125.3" y2="61.8" />
+      <line x1="171.3" y1="24.5" x2="155.9" y2="31.4" />
+      <line x1="171.3" y1="24.5" x2="176.0" y2="46.5" />
+      <line x1="108.2" y1="39.9" x2="111.6" y2="25.6" />
+      <line x1="108.2" y1="39.9" x2="100.0" y2="21.1" />
+      <line x1="108.2" y1="39.9" x2="122.9" y2="31.8" />
+      <line x1="60.6" y1="102.7" x2="61.2" y2="115.6" />
+      <line x1="60.6" y1="102.7" x2="52.0" y2="93.3" />
+      <line x1="111.6" y1="25.6" x2="100.0" y2="21.1" />
+      <line x1="111.6" y1="25.6" x2="123.4" y2="17.3" />
+      <line x1="111.6" y1="25.6" x2="122.9" y2="31.8" />
+      <line x1="194.3" y1="66.7" x2="208.3" y2="64.8" />
+      <line x1="194.3" y1="66.7" x2="183.1" y2="77.8" />
+      <line x1="198.0" y1="113.2" x2="211.0" y2="113.6" />
+      <line x1="198.0" y1="113.2" x2="195.6" y2="100.8" />
+      <line x1="198.0" y1="113.2" x2="200.4" y2="126.9" />
+      <line x1="70.3" y1="132.3" x2="80.6" y2="118.2" />
+      <line x1="70.3" y1="132.3" x2="82.5" y2="138.0" />
+      <line x1="70.3" y1="132.3" x2="58.4" y2="135.9" />
+      <line x1="70.3" y1="132.3" x2="72.3" y2="142.9" />
+      <line x1="42.8" y1="103.4" x2="52.0" y2="93.3" />
+      <line x1="80.6" y1="118.2" x2="78.0" y2="103.7" />
+      <line x1="111.0" y1="125.6" x2="101.7" y2="136.3" />
+      <line x1="173.0" y1="86.3" x2="172.5" y2="71.6" />
+      <line x1="173.0" y1="86.3" x2="183.1" y2="77.8" />
+      <line x1="173.0" y1="86.3" x2="184.5" y2="92.4" />
+      <line x1="229.6" y1="58.7" x2="240.6" y2="75.1" />
+      <line x1="229.6" y1="58.7" x2="213.9" y2="53.9" />
+      <line x1="66.7" y1="72.4" x2="58.6" y2="81.8" />
+      <line x1="66.7" y1="72.4" x2="54.9" y2="67.6" />
+      <line x1="140.5" y1="57.8" x2="141.5" y2="41.6" />
+      <line x1="140.5" y1="57.8" x2="149.2" y2="70.3" />
+      <line x1="140.5" y1="57.8" x2="125.3" y2="61.8" />
+      <line x1="44.7" y1="31.3" x2="56.6" y2="38.0" />
+      <line x1="44.7" y1="31.3" x2="59.5" y2="22.4" />
+      <line x1="212.8" y1="129.1" x2="211.0" y2="113.6" />
+      <line x1="212.8" y1="129.1" x2="200.4" y2="126.9" />
+      <line x1="52.8" y1="125.0" x2="61.2" y2="115.6" />
+      <line x1="52.8" y1="125.0" x2="33.7" y2="123.8" />
+      <line x1="52.8" y1="125.0" x2="58.4" y2="135.9" />
+      <line x1="209.8" y1="87.1" x2="195.6" y2="100.8" />
+      <line x1="58.6" y1="81.8" x2="52.0" y2="93.3" />
+      <line x1="155.9" y1="31.4" x2="159.7" y2="44.6" />
+      <line x1="155.9" y1="31.4" x2="141.5" y2="41.6" />
+      <line x1="164.3" y1="58.4" x2="172.5" y2="71.6" />
+      <line x1="164.3" y1="58.4" x2="159.7" y2="44.6" />
+      <line x1="172.5" y1="71.6" x2="183.1" y2="77.8" />
+      <line x1="188.2" y1="43.6" x2="201.8" y2="47.4" />
+      <line x1="188.2" y1="43.6" x2="176.0" y2="46.5" />
+      <line x1="159.7" y1="44.6" x2="176.0" y2="46.5" />
+      <line x1="75.0" y1="56.7" x2="80.5" y2="42.7" />
+      <line x1="22.9" y1="114.7" x2="33.7" y2="123.8" />
+      <line x1="208.3" y1="64.8" x2="201.8" y2="47.4" />
+      <line x1="208.3" y1="64.8" x2="213.9" y2="53.9" />
+      <line x1="201.8" y1="47.4" x2="213.9" y2="53.9" />
+      <line x1="201.8" y1="47.4" x2="215.0" y2="40.9" />
+      <line x1="108.4" y1="78.7" x2="110.8" y2="93.3" />
+      <line x1="108.4" y1="78.7" x2="99.7" y2="66.0" />
+      <line x1="131.6" y1="96.8" x2="146.4" y2="95.9" />
+      <line x1="131.6" y1="96.8" x2="136.9" y2="109.1" />
+      <line x1="131.6" y1="96.8" x2="119.0" y2="102.4" />
+      <line x1="195.6" y1="100.8" x2="184.5" y2="92.4" />
+      <line x1="110.8" y1="93.3" x2="119.0" y2="102.4" />
+      <line x1="213.9" y1="53.9" x2="215.0" y2="40.9" />
+      <line x1="34.2" y1="87.9" x2="19.1" y2="94.6" />
+      <line x1="163.2" y1="115.4" x2="159.4" y2="100.9" />
+      <line x1="91.5" y1="98.9" x2="78.0" y2="103.7" />
+      <line x1="56.6" y1="38.0" x2="59.5" y2="22.4" />
+      <line x1="101.7" y1="136.3" x2="109.0" y2="150.3" />
+      <line x1="101.7" y1="136.3" x2="96.9" y2="147.6" />
+      <line x1="159.4" y1="100.9" x2="146.4" y2="95.9" />
+      <line x1="18.5" y1="65.2" x2="39.9" y2="66.1" />
+      <line x1="82.5" y1="138.0" x2="72.3" y2="142.9" />
+      <line x1="82.5" y1="138.0" x2="86.2" y2="149.4" />
+      <line x1="54.9" y1="67.6" x2="39.9" y2="66.1" />
+      <line x1="123.4" y1="17.3" x2="122.9" y2="31.8" />
+      <line x1="58.4" y1="135.9" x2="53.5" y2="143.9" />
+      <line x1="58.4" y1="135.9" x2="62.5" y2="146.5" />
+      <line x1="91.6" y1="163.2" x2="79.4" y2="167.9" />
+      <line x1="91.6" y1="163.2" x2="105.0" y2="161.5" />
+      <line x1="91.6" y1="163.2" x2="86.2" y2="149.4" />
+      <line x1="77.0" y1="153.8" x2="79.4" y2="167.9" />
+      <line x1="77.0" y1="153.8" x2="72.3" y2="142.9" />
+      <line x1="77.0" y1="153.8" x2="66.7" y2="155.7" />
+      <line x1="77.0" y1="153.8" x2="86.2" y2="149.4" />
+      <line x1="79.4" y1="167.9" x2="69.0" y2="169.6" />
+      <line x1="109.0" y1="150.3" x2="105.0" y2="161.5" />
+      <line x1="109.0" y1="150.3" x2="96.9" y2="147.6" />
+      <line x1="72.3" y1="142.9" x2="62.5" y2="146.5" />
+      <line x1="56.7" y1="157.5" x2="60.2" y2="166.5" />
+      <line x1="56.7" y1="157.5" x2="66.7" y2="155.7" />
+      <line x1="56.7" y1="157.5" x2="53.5" y2="143.9" />
+      <line x1="56.7" y1="157.5" x2="62.5" y2="146.5" />
+      <line x1="105.0" y1="161.5" x2="96.9" y2="147.6" />
+      <line x1="60.2" y1="166.5" x2="66.7" y2="155.7" />
+      <line x1="60.2" y1="166.5" x2="69.0" y2="169.6" />
+      <line x1="96.9" y1="147.6" x2="86.2" y2="149.4" />
+      <line x1="66.7" y1="155.7" x2="62.5" y2="146.5" />
+      <line x1="66.7" y1="155.7" x2="69.0" y2="169.6" />
+      <line x1="53.5" y1="143.9" x2="62.5" y2="146.5" />
+    </g>
+    <g class="nodes">
+      <circle cx="44.9" cy="77.3" r="2.29" opacity="0.73" />
+      <circle cx="133.7" cy="120.9" r="2.41" opacity="0.78" />
+      <circle cx="41.2" cy="43.2" r="2.01" opacity="0.62" />
+      <circle cx="153.8" cy="83.9" r="2.67" opacity="0.89" />
+      <circle cx="195.0" cy="82.8" r="2.50" opacity="0.82" />
+      <circle cx="183.1" cy="109.7" r="2.40" opacity="0.78" />
+      <circle cx="72.2" cy="90.9" r="2.49" opacity="0.82" />
+      <circle cx="43.0" cy="115.6" r="1.90" opacity="0.57" />
+      <circle cx="119.6" cy="115.4" r="2.47" opacity="0.81" />
+      <circle cx="172.9" cy="98.9" r="2.55" opacity="0.84" />
+      <circle cx="65.5" cy="46.7" r="2.34" opacity="0.75" />
+      <circle cx="134.1" cy="25.3" r="2.31" opacity="0.74" />
+      <circle cx="94.9" cy="84.0" r="2.63" opacity="0.87" />
+      <circle cx="84.0" cy="71.8" r="2.59" opacity="0.85" />
+      <circle cx="216.1" cy="101.9" r="2.20" opacity="0.70" />
+      <circle cx="148.5" cy="19.0" r="2.15" opacity="0.68" />
+      <circle cx="178.7" cy="60.4" r="2.56" opacity="0.84" />
+      <circle cx="113.4" cy="64.7" r="2.67" opacity="0.89" />
+      <circle cx="227.3" cy="74.5" r="2.19" opacity="0.69" />
+      <circle cx="68.7" cy="31.7" r="2.15" opacity="0.68" />
+      <circle cx="29.0" cy="102.0" r="1.88" opacity="0.57" />
+      <circle cx="127.0" cy="43.9" r="2.56" opacity="0.84" />
+      <circle cx="141.3" cy="84.3" r="2.69" opacity="0.89" />
+      <circle cx="115.9" cy="51.9" r="2.61" opacity="0.86" />
+      <circle cx="78.8" cy="20.0" r="1.96" opacity="0.60" />
+      <circle cx="121.6" cy="79.8" r="2.69" opacity="0.90" />
+      <circle cx="223.0" cy="117.4" r="1.80" opacity="0.53" />
+      <circle cx="89.6" cy="127.9" r="2.16" opacity="0.68" />
+      <circle cx="120.4" cy="133.8" r="2.14" opacity="0.67" />
+      <circle cx="236.6" cy="118.8" r="1.65" opacity="0.47" />
+      <circle cx="149.2" cy="129.7" r="2.23" opacity="0.71" />
+      <circle cx="187.9" cy="132.7" r="1.91" opacity="0.58" />
+      <circle cx="53.0" cy="54.2" r="2.29" opacity="0.73" />
+      <circle cx="149.8" cy="109.9" r="2.52" opacity="0.83" />
+      <circle cx="180.8" cy="32.5" r="2.28" opacity="0.73" />
+      <circle cx="169.1" cy="130.1" r="2.14" opacity="0.67" />
+      <circle cx="29.6" cy="58.3" r="2.00" opacity="0.62" />
+      <circle cx="97.9" cy="109.9" r="2.48" opacity="0.81" />
+      <circle cx="23.8" cy="78.3" r="1.97" opacity="0.60" />
+      <circle cx="92.1" cy="53.0" r="2.55" opacity="0.84" />
+      <circle cx="91.7" cy="30.8" r="2.30" opacity="0.74" />
+      <circle cx="232.4" cy="85.7" r="2.10" opacity="0.65" />
+      <circle cx="199.9" cy="34.8" r="2.16" opacity="0.68" />
+      <circle cx="135.4" cy="68.9" r="2.69" opacity="0.90" />
+      <circle cx="171.3" cy="24.5" r="2.19" opacity="0.69" />
+      <circle cx="108.2" cy="39.9" r="2.49" opacity="0.81" />
+      <circle cx="60.6" cy="102.7" r="2.32" opacity="0.75" />
+      <circle cx="111.6" cy="25.6" r="2.29" opacity="0.73" />
+      <circle cx="194.3" cy="66.7" r="2.50" opacity="0.82" />
+      <circle cx="198.0" cy="113.2" r="2.25" opacity="0.71" />
+      <circle cx="70.3" cy="132.3" r="1.84" opacity="0.55" />
+      <circle cx="42.8" cy="103.4" r="2.11" opacity="0.66" />
+      <circle cx="80.6" cy="118.2" r="2.28" opacity="0.73" />
+      <circle cx="111.0" cy="125.6" r="2.30" opacity="0.74" />
+      <circle cx="173.0" cy="86.3" r="2.61" opacity="0.86" />
+      <circle cx="229.6" cy="58.7" r="2.09" opacity="0.65" />
+      <circle cx="66.7" cy="72.4" r="2.49" opacity="0.81" />
+      <circle cx="140.5" cy="57.8" r="2.65" opacity="0.88" />
+      <circle cx="44.7" cy="31.3" r="1.78" opacity="0.53" />
+      <circle cx="237.3" cy="98.9" r="1.88" opacity="0.57" />
+      <circle cx="212.8" cy="129.1" r="1.65" opacity="0.47" />
+      <circle cx="52.8" cy="125.0" r="1.81" opacity="0.54" />
+      <circle cx="209.8" cy="87.1" r="2.37" opacity="0.77" />
+      <circle cx="58.6" cy="81.8" r="2.42" opacity="0.79" />
+      <circle cx="155.9" cy="31.4" r="2.38" opacity="0.77" />
+      <circle cx="240.6" cy="75.1" r="1.96" opacity="0.60" />
+      <circle cx="164.3" cy="58.4" r="2.61" opacity="0.86" />
+      <circle cx="172.5" cy="71.6" r="2.62" opacity="0.87" />
+      <circle cx="188.2" cy="43.6" r="2.38" opacity="0.77" />
+      <circle cx="159.7" cy="44.6" r="2.53" opacity="0.83" />
+      <circle cx="141.5" cy="41.6" r="2.53" opacity="0.83" />
+      <circle cx="75.0" cy="56.7" r="2.49" opacity="0.81" />
+      <circle cx="22.9" cy="114.7" r="1.65" opacity="0.47" />
+      <circle cx="208.3" cy="64.8" r="2.38" opacity="0.77" />
+      <circle cx="201.8" cy="47.4" r="2.32" opacity="0.74" />
+      <circle cx="61.2" cy="115.6" r="2.16" opacity="0.68" />
+      <circle cx="108.4" cy="78.7" r="2.67" opacity="0.89" />
+      <circle cx="131.6" cy="96.8" r="2.64" opacity="0.88" />
+      <circle cx="52.0" cy="93.3" r="2.32" opacity="0.74" />
+      <circle cx="149.2" cy="70.3" r="2.68" opacity="0.89" />
+      <circle cx="211.0" cy="113.6" r="2.10" opacity="0.66" />
+      <circle cx="195.6" cy="100.8" r="2.40" opacity="0.78" />
+      <circle cx="110.8" cy="93.3" r="2.64" opacity="0.88" />
+      <circle cx="213.9" cy="53.9" r="2.26" opacity="0.72" />
+      <circle cx="34.2" cy="87.9" r="2.13" opacity="0.67" />
+      <circle cx="80.5" cy="42.7" r="2.40" opacity="0.78" />
+      <circle cx="163.2" cy="115.4" r="2.43" opacity="0.79" />
+      <circle cx="33.7" cy="123.8" r="1.65" opacity="0.47" />
+      <circle cx="135.1" cy="136.5" r="2.08" opacity="0.65" />
+      <circle cx="91.5" cy="98.9" r="2.55" opacity="0.84" />
+      <circle cx="56.6" cy="38.0" r="2.14" opacity="0.67" />
+      <circle cx="78.0" cy="103.7" r="2.44" opacity="0.80" />
+      <circle cx="99.7" cy="66.0" r="2.64" opacity="0.87" />
+      <circle cx="101.7" cy="136.3" r="2.01" opacity="0.62" />
+      <circle cx="59.5" cy="22.4" r="1.76" opacity="0.52" />
+      <circle cx="176.0" cy="46.5" r="2.48" opacity="0.81" />
+      <circle cx="125.3" cy="61.8" r="2.67" opacity="0.89" />
+      <circle cx="159.4" cy="100.9" r="2.58" opacity="0.85" />
+      <circle cx="19.1" cy="94.6" r="1.72" opacity="0.50" />
+      <circle cx="100.0" cy="21.1" r="2.15" opacity="0.68" />
+      <circle cx="18.5" cy="65.2" r="1.80" opacity="0.53" />
+      <circle cx="183.1" cy="77.8" r="2.58" opacity="0.85" />
+      <circle cx="82.5" cy="138.0" r="1.76" opacity="0.52" />
+      <circle cx="146.4" cy="95.9" r="2.64" opacity="0.87" />
+      <circle cx="215.0" cy="40.9" r="2.09" opacity="0.65" />
+      <circle cx="200.4" cy="126.9" r="1.93" opacity="0.59" />
+      <circle cx="54.9" cy="67.6" r="2.38" opacity="0.77" />
+      <circle cx="184.5" cy="92.4" r="2.53" opacity="0.83" />
+      <circle cx="39.9" cy="66.1" r="2.22" opacity="0.70" />
+      <circle cx="123.4" cy="17.3" r="2.13" opacity="0.67" />
+      <circle cx="58.4" cy="135.9" r="1.65" opacity="0.47" />
+      <circle cx="122.9" cy="31.8" r="2.41" opacity="0.78" />
+      <circle cx="136.9" cy="109.1" r="2.55" opacity="0.84" />
+      <circle cx="119.0" cy="102.4" r="2.60" opacity="0.86" />
+      <circle cx="91.6" cy="163.2" r="1.65" opacity="0.47" />
+      <circle cx="77.0" cy="153.8" r="1.65" opacity="0.47" />
+      <circle cx="79.4" cy="167.9" r="1.65" opacity="0.47" />
+      <circle cx="109.0" cy="150.3" r="1.65" opacity="0.47" />
+      <circle cx="72.3" cy="142.9" r="1.65" opacity="0.47" />
+      <circle cx="56.7" cy="157.5" r="1.65" opacity="0.47" />
+      <circle cx="105.0" cy="161.5" r="1.65" opacity="0.47" />
+      <circle cx="60.2" cy="166.5" r="1.65" opacity="0.47" />
+      <circle cx="96.9" cy="147.6" r="1.65" opacity="0.47" />
+      <circle cx="66.7" cy="155.7" r="1.65" opacity="0.47" />
+      <circle cx="53.5" cy="143.9" r="1.65" opacity="0.47" />
+      <circle cx="86.2" cy="149.4" r="1.65" opacity="0.47" />
+      <circle cx="62.5" cy="146.5" r="1.65" opacity="0.47" />
+      <circle cx="69.0" cy="169.6" r="1.65" opacity="0.47" />
     </g>
 
-    <g class="node-deep">
-      <circle cx="54" cy="28" r="2.1" />
-      <circle cx="86" cy="20" r="2.1" />
-      <circle cx="118" cy="26" r="2.1" />
-      <circle cx="72" cy="62" r="2.2" />
-      <circle cx="58" cy="102" r="2.2" />
-      <circle cx="78" cy="112" r="2" />
-    </g>
-    <g class="node-rest">
-      <circle cx="24" cy="58" r="2.8" />
-      <circle cx="40" cy="38" r="2.5" />
-      <circle cx="44" cy="78" r="2.5" />
-      <circle cx="56" cy="54" r="2.8" />
-      <circle cx="66" cy="24" r="2.8" />
-      <circle cx="62" cy="88" r="2.4" />
-      <circle cx="76" cy="46" r="2.8" />
-      <circle cx="74" cy="72" r="2.8" />
-      <circle cx="96" cy="22" r="2.6" />
-      <circle cx="94" cy="60" r="2.6" />
-      <circle cx="98" cy="82" r="2.6" />
-      <circle cx="108" cy="40" r="2.8" />
-      <circle cx="116" cy="62" r="2.8" />
-      <circle cx="126" cy="30" r="2.8" />
-      <circle cx="136" cy="44" r="2.7" />
-      <circle cx="138" cy="68" r="2.8" />
-      <circle cx="148" cy="44" r="2.8" />
-      <circle cx="154" cy="58" r="2.6" />
-      <circle cx="124" cy="82" r="2.5" />
-    </g>
-
+    <!-- 5 Functional Networks -->
     <g class="net-1">
-      <path class="tract" stroke="#0969da" d="M 66,24 Q 96,18 126,30" />
-      <path class="tract" stroke="#0969da" d="M 76,46 Q 104,36 136,44" />
-      <path class="tract-sub" stroke="#218bff" d="M 66,24 Q 88,34 108,40" />
-      <path class="tract-sub" stroke="#218bff" d="M 126,30 Q 138,36 148,44" />
-      <circle cx="66" cy="24" r="8" class="halo" stroke="#0969da" />
-      <circle cx="126" cy="30" r="8.5" class="halo" stroke="#0969da" />
-      <circle cx="66" cy="24" r="4.6" fill="#0969da" />
-      <circle cx="76" cy="46" r="3.8" fill="#218bff" />
-      <circle cx="108" cy="40" r="4" fill="#0969da" />
-      <circle cx="126" cy="30" r="5" fill="#0969da" />
-      <circle cx="136" cy="44" r="4" fill="#218bff" />
-      <circle cx="148" cy="44" r="4.2" fill="#0969da" />
-      <text x="92" y="148" class="tag" fill="#0969da">FPN · Executive</text>
+      <path class="tract" stroke="#0969da" d="M 91.7,30.8 Q 139.9,21.2 188.2,43.6" />
+      <path class="tract" stroke="#0969da" d="M 113.4,64.7 Q 160.9,54.8 208.3,64.8" />
+      <path class="tract" stroke="#0969da" d="M 91.7,30.8 Q 128.0,36.6 164.3,58.4" />
+      <path class="tract-sub" stroke="#218bff" d="M 164.3,58.4 Q 176.2,45.0 188.2,43.6" />
+      <path class="tract-sub" stroke="#218bff" d="M 188.2,43.6 Q 208.9,45.2 229.6,58.7" />
+      <path class="tract-sub" stroke="#218bff" d="M 113.4,64.7 Q 138.9,57.5 164.3,58.4" />
+      <circle cx="91.7" cy="30.8" r="9" class="halo" stroke="#0969da" />
+      <circle cx="188.2" cy="43.6" r="9" class="halo" stroke="#0969da" />
+      <circle cx="91.7" cy="30.8" r="4.6" fill="#0969da" />
+      <circle cx="113.4" cy="64.7" r="3.4" fill="#218bff" />
+      <circle cx="164.3" cy="58.4" r="3.4" fill="#0969da" />
+      <circle cx="188.2" cy="43.6" r="4.6" fill="#218bff" />
+      <circle cx="208.3" cy="64.8" r="3.4" fill="#0969da" />
+      <circle cx="229.6" cy="58.7" r="3.4" fill="#218bff" />
+      <text x="134" y="198" class="tag" fill="#0969da">128-ch · FPN · Executive</text>
     </g>
-
     <g class="net-2">
-      <path class="tract" stroke="#8250df" d="M 74,72 Q 102,38 138,68" />
-      <path class="tract-sub" stroke="#a475f9" d="M 74,72 Q 94,54 116,62" />
-      <path class="tract-sub" stroke="#a475f9" d="M 74,72 Q 106,84 138,68" />
-      <circle cx="74" cy="72" r="8" class="halo" stroke="#8250df" />
-      <circle cx="138" cy="68" r="8" class="halo" stroke="#8250df" />
-      <circle cx="74" cy="72" r="4.8" fill="#8250df" />
-      <circle cx="94" cy="60" r="3.6" fill="#a475f9" />
-      <circle cx="108" cy="50" r="3.6" fill="#8250df" />
-      <circle cx="116" cy="62" r="4" fill="#a475f9" />
-      <circle cx="138" cy="68" r="4.8" fill="#8250df" />
-      <text x="92" y="148" class="tag" fill="#8250df">Arcuate · Language</text>
+      <path class="tract" stroke="#8250df" d="M 97.9,109.9 Q 157.0,61.9 216.1,101.9" />
+      <path class="tract" stroke="#8250df" d="M 97.9,109.9 Q 123.5,72.1 149.2,70.3" />
+      <path class="tract" stroke="#8250df" d="M 149.2,70.3 Q 182.6,72.1 216.1,101.9" />
+      <path class="tract-sub" stroke="#a475f9" d="M 131.6,96.8 Q 152.3,81.5 173.0,86.3" />
+      <path class="tract-sub" stroke="#a475f9" d="M 97.9,109.9 Q 130.6,124.7 163.2,115.4" />
+      <path class="tract-sub" stroke="#a475f9" d="M 163.2,115.4 Q 189.6,120.7 216.1,101.9" />
+      <circle cx="97.9" cy="109.9" r="9" class="halo" stroke="#8250df" />
+      <circle cx="216.1" cy="101.9" r="9" class="halo" stroke="#8250df" />
+      <circle cx="97.9" cy="109.9" r="4.6" fill="#8250df" />
+      <circle cx="131.6" cy="96.8" r="3.4" fill="#a475f9" />
+      <circle cx="149.2" cy="70.3" r="3.4" fill="#8250df" />
+      <circle cx="173.0" cy="86.3" r="3.4" fill="#a475f9" />
+      <circle cx="216.1" cy="101.9" r="4.6" fill="#8250df" />
+      <circle cx="163.2" cy="115.4" r="3.4" fill="#a475f9" />
+      <text x="134" y="198" class="tag" fill="#8250df">128-ch · Arcuate · Language</text>
     </g>
-
     <g class="net-3">
-      <path class="tract" stroke="#1a7f37" d="M 24,58 Q 38,38 66,24" />
-      <path class="tract" stroke="#1a7f37" d="M 24,58 Q 58,84 98,82" />
-      <path class="tract-sub" stroke="#2da44e" d="M 24,58 Q 40,56 56,54" />
-      <path class="tract-sub" stroke="#2da44e" d="M 98,82 Q 112,84 124,82" />
-      <circle cx="24" cy="58" r="8.5" class="halo" stroke="#1a7f37" />
-      <circle cx="24" cy="58" r="5" fill="#1a7f37" />
-      <circle cx="40" cy="38" r="3.8" fill="#2da44e" />
-      <circle cx="66" cy="24" r="4.4" fill="#1a7f37" />
-      <circle cx="44" cy="78" r="3.8" fill="#2da44e" />
-      <circle cx="98" cy="82" r="4.4" fill="#1a7f37" />
-      <circle cx="124" cy="82" r="3.8" fill="#2da44e" />
-      <text x="92" y="148" class="tag" fill="#1a7f37">V1 → Dorsal / Ventral</text>
+      <path class="tract" stroke="#1a7f37" d="M 34.2,87.9 Q 63.0,39.4 91.7,30.8" />
+      <path class="tract" stroke="#1a7f37" d="M 34.2,87.9 Q 72.6,124.8 111.0,125.6" />
+      <path class="tract" stroke="#1a7f37" d="M 111.0,125.6 Q 140.1,133.8 169.1,130.1" />
+      <path class="tract-sub" stroke="#2da44e" d="M 34.2,87.9 Q 44.5,69.8 54.9,67.6" />
+      <path class="tract-sub" stroke="#2da44e" d="M 54.9,67.6 Q 73.3,41.2 91.7,30.8" />
+      <path class="tract-sub" stroke="#2da44e" d="M 34.2,87.9 Q 47.7,109.8 61.2,115.6" />
+      <circle cx="34.2" cy="87.9" r="9" class="halo" stroke="#1a7f37" />
+      <circle cx="91.7" cy="30.8" r="9" class="halo" stroke="#1a7f37" />
+      <circle cx="111.0" cy="125.6" r="9" class="halo" stroke="#1a7f37" />
+      <circle cx="34.2" cy="87.9" r="4.6" fill="#1a7f37" />
+      <circle cx="54.9" cy="67.6" r="3.4" fill="#2da44e" />
+      <circle cx="91.7" cy="30.8" r="4.6" fill="#1a7f37" />
+      <circle cx="61.2" cy="115.6" r="3.4" fill="#2da44e" />
+      <circle cx="111.0" cy="125.6" r="4.6" fill="#1a7f37" />
+      <circle cx="169.1" cy="130.1" r="3.4" fill="#2da44e" />
+      <text x="134" y="198" class="tag" fill="#1a7f37">128-ch · V1 → Dorsal / Ventral</text>
     </g>
-
     <g class="net-4">
-      <path class="tract" stroke="#9a6700" d="M 56,54 Q 102,28 148,44" />
-      <path class="tract-sub" stroke="#bf8700" d="M 56,54 Q 50,68 62,88" />
-      <path class="tract-sub" stroke="#bf8700" d="M 148,44 Q 154,50 154,58" />
-      <path class="tract-sub" stroke="#bf8700" d="M 56,54 Q 78,68 98,82" />
-      <circle cx="56" cy="54" r="8" class="halo" stroke="#9a6700" />
-      <circle cx="148" cy="44" r="8" class="halo" stroke="#9a6700" />
-      <circle cx="56" cy="54" r="4.8" fill="#9a6700" />
-      <circle cx="62" cy="88" r="3.8" fill="#bf8700" />
-      <circle cx="98" cy="82" r="3.8" fill="#bf8700" />
-      <circle cx="148" cy="44" r="4.8" fill="#9a6700" />
-      <circle cx="154" cy="58" r="4" fill="#bf8700" />
-      <text x="92" y="148" class="tag" fill="#9a6700">DMN · Default Mode</text>
+      <path class="tract" stroke="#9a6700" d="M 84.0,71.8 Q 156.8,39.2 229.6,58.7" />
+      <path class="tract" stroke="#9a6700" d="M 84.0,71.8 Q 121.8,44.2 159.7,44.6" />
+      <path class="tract" stroke="#9a6700" d="M 159.7,44.6 Q 194.6,41.7 229.6,58.7" />
+      <path class="tract-sub" stroke="#bf8700" d="M 84.0,71.8 Q 91.0,96.8 97.9,109.9" />
+      <path class="tract-sub" stroke="#bf8700" d="M 84.0,71.8 Q 116.6,112.8 149.2,129.7" />
+      <path class="tract-sub" stroke="#bf8700" d="M 229.6,58.7 Q 231.0,78.2 232.4,85.7" />
+      <circle cx="84.0" cy="71.8" r="9" class="halo" stroke="#9a6700" />
+      <circle cx="229.6" cy="58.7" r="9" class="halo" stroke="#9a6700" />
+      <circle cx="84.0" cy="71.8" r="4.6" fill="#9a6700" />
+      <circle cx="97.9" cy="109.9" r="3.4" fill="#bf8700" />
+      <circle cx="149.2" cy="129.7" r="3.4" fill="#9a6700" />
+      <circle cx="229.6" cy="58.7" r="4.6" fill="#bf8700" />
+      <circle cx="232.4" cy="85.7" r="3.4" fill="#9a6700" />
+      <circle cx="159.7" cy="44.6" r="3.4" fill="#bf8700" />
+      <text x="134" y="198" class="tag" fill="#9a6700">128-ch · DMN · Default Mode</text>
     </g>
-
     <g class="net-5">
-      <path class="tract" stroke="#bf3989" d="M 116,62 Q 118,46 108,40" />
-      <path class="tract" stroke="#bf3989" d="M 108,40 Q 104,28 96,22" />
-      <path class="tract-sub" stroke="#db61a2" d="M 116,62 Q 130,54 136,44" />
-      <path class="tract-sub" stroke="#db61a2" d="M 116,62 Q 128,66 138,68" />
-      <circle cx="116" cy="62" r="8.5" class="halo" stroke="#bf3989" />
-      <circle cx="108" cy="40" r="7.5" class="halo" stroke="#bf3989" />
-      <circle cx="116" cy="62" r="5" fill="#bf3989" />
-      <circle cx="108" cy="40" r="4.6" fill="#bf3989" />
-      <circle cx="96" cy="22" r="4" fill="#db61a2" />
-      <circle cx="136" cy="44" r="3.8" fill="#db61a2" />
-      <circle cx="138" cy="68" r="3.8" fill="#db61a2" />
-      <text x="92" y="148" class="tag" fill="#bf3989">SN · Salience</text>
+      <path class="tract" stroke="#bf3989" d="M 173.0,86.3 Q 168.7,66.3 164.3,58.4" />
+      <path class="tract" stroke="#bf3989" d="M 164.3,58.4 Q 152.9,42.0 141.5,41.6" />
+      <path class="tract" stroke="#bf3989" d="M 173.0,86.3 Q 183.7,70.5 194.3,66.7" />
+      <path class="tract-sub" stroke="#db61a2" d="M 173.0,86.3 Q 184.3,99.5 195.6,100.8" />
+      <path class="tract-sub" stroke="#db61a2" d="M 164.3,58.4 Q 179.3,56.5 194.3,66.7" />
+      <circle cx="173.0" cy="86.3" r="9" class="halo" stroke="#bf3989" />
+      <circle cx="164.3" cy="58.4" r="9" class="halo" stroke="#bf3989" />
+      <circle cx="173.0" cy="86.3" r="4.6" fill="#bf3989" />
+      <circle cx="164.3" cy="58.4" r="4.6" fill="#db61a2" />
+      <circle cx="141.5" cy="41.6" r="3.4" fill="#bf3989" />
+      <circle cx="194.3" cy="66.7" r="3.4" fill="#db61a2" />
+      <circle cx="195.6" cy="100.8" r="3.4" fill="#bf3989" />
+      <text x="134" y="198" class="tag" fill="#bf3989">128-ch · SN · Salience</text>
     </g>
   </g>
 </svg>
