@@ -5,18 +5,39 @@
     .name { font: 700 28px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; fill: #f0f6fc; }
     .handle { font: 400 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b949e; }
     .bio { font: 400 13.5px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; fill: #8b949e; }
-    .outline { fill: #58a6ff; fill-opacity: 0.05; stroke: #30363d; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
-    .sulcus { fill: none; stroke: #30363d; stroke-width: 1.1; stroke-linecap: round; opacity: 0.7; }
-    .edge { stroke: #30363d; stroke-width: 1.15; fill: none; }
-    .signal { stroke: #58a6ff; stroke-width: 1.7; fill: none; stroke-dasharray: 4 14; opacity: 0.9; animation: flow 2.8s linear infinite; }
-    .signal-slow { stroke: #79c0ff; stroke-width: 1.4; fill: none; stroke-dasharray: 3 15; opacity: 0.75; animation: flow 3.8s linear infinite; }
-    .n1 { fill: #388bfd; transform-box: fill-box; transform-origin: center; animation: pulse 3.2s ease-in-out infinite; }
-    .n2 { fill: #58a6ff; transform-box: fill-box; transform-origin: center; animation: pulse 3.2s ease-in-out 1.1s infinite; }
-    .n3 { fill: #a5d6ff; transform-box: fill-box; transform-origin: center; animation: pulse 3.2s ease-in-out 2.2s infinite; }
+    .outline { fill: #58a6ff; fill-opacity: 0.04; stroke: #30363d; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+    .sulcus { fill: none; stroke: #30363d; stroke-width: 1.05; stroke-linecap: round; opacity: 0.65; }
+    .base-edge { fill: none; stroke: #30363d; stroke-width: 1.1; opacity: 0.55; }
+    .base-node { fill: #30363d; }
+
+    .net-fpn { opacity: 0; animation: phase1 12s ease-in-out infinite; }
+    .net-lang { opacity: 0; animation: phase2 12s ease-in-out infinite; }
+    .net-vis { opacity: 0; animation: phase3 12s ease-in-out infinite; }
+
+    .tract-fpn { fill: none; stroke: #58a6ff; stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 6 12; animation: flow 1.8s linear infinite; }
+    .tract-lang { fill: none; stroke: #a371f7; stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 6 12; animation: flow 1.8s linear infinite; }
+    .tract-vis { fill: none; stroke: #3fb950; stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 6 12; animation: flow 1.8s linear infinite; }
+
+    .node-fpn { fill: #58a6ff; }
+    .node-lang { fill: #a371f7; }
+    .node-vis { fill: #3fb950; }
+    .tag { font: 500 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; text-anchor: middle; letter-spacing: 0.4px; }
+
     @keyframes flow { to { stroke-dashoffset: -36; } }
-    @keyframes pulse {
-      0%, 100% { opacity: 0.5; transform: scale(1); }
-      50% { opacity: 1; transform: scale(1.24); }
+    @keyframes phase1 {
+      0%, 4% { opacity: 0; }
+      10%, 27% { opacity: 1; }
+      33%, 100% { opacity: 0; }
+    }
+    @keyframes phase2 {
+      0%, 35% { opacity: 0; }
+      42%, 60% { opacity: 1; }
+      66%, 100% { opacity: 0; }
+    }
+    @keyframes phase3 {
+      0%, 68% { opacity: 0; }
+      75%, 93% { opacity: 1; }
+      99%, 100% { opacity: 0; }
     }
   </style>
 
@@ -26,51 +47,46 @@
   <text x="44" y="104" class="name">안주강 <tspan dx="6" class="handle">@JuKang80</tspan></text>
   <text x="44" y="140" class="bio">연구 일상에서 매일 쓰는 도구와 AI 네이티브 워크플로우를 만듭니다.</text>
 
-  <g transform="translate(622, 26)">
+  <g transform="translate(622, 18)">
     <path class="outline" d="M 42,92 C 18,86 10,60 22,38 C 34,18 60,10 90,12 C 122,14 150,28 158,52 C 164,70 152,86 134,90 C 118,93 106,88 96,95 C 88,101 84,114 76,120 C 68,125 60,119 63,108 C 65,99 56,95 42,92 Z" />
-    <path class="sulcus" d="M 80,22 C 74,40 80,54 94,64" />
-    <path class="sulcus" d="M 102,68 C 118,68 134,63 144,54" />
+    <path class="sulcus" d="M 86,20 C 80,38 84,52 96,62" />
+    <path class="sulcus" d="M 98,68 C 116,67 132,62 144,53" />
 
-    <g class="edge">
-      <line x1="32" y1="54" x2="62" y2="28" />
-      <line x1="32" y1="54" x2="78" y2="54" />
-      <line x1="32" y1="54" x2="46" y2="80" />
-      <line x1="46" y1="80" x2="78" y2="54" />
-      <line x1="46" y1="80" x2="74" y2="88" />
-      <line x1="62" y1="28" x2="96" y2="24" />
-      <line x1="62" y1="28" x2="78" y2="54" />
-      <line x1="96" y1="24" x2="128" y2="36" />
-      <line x1="96" y1="24" x2="106" y2="54" />
-      <line x1="78" y1="54" x2="106" y2="54" />
-      <line x1="78" y1="54" x2="74" y2="88" />
-      <line x1="106" y1="54" x2="128" y2="36" />
-      <line x1="106" y1="54" x2="146" y2="58" />
-      <line x1="106" y1="54" x2="124" y2="78" />
-      <line x1="128" y1="36" x2="146" y2="58" />
-      <line x1="146" y1="58" x2="124" y2="78" />
-      <line x1="124" y1="78" x2="74" y2="88" />
-      <line x1="74" y1="88" x2="71" y2="112" />
+    <path class="base-edge" d="M 66,28 Q 98,24 130,36" />
+    <path class="base-edge" d="M 74,72 Q 102,42 136,66" />
+    <path class="base-edge" d="M 28,58 Q 44,38 66,28" />
+    <path class="base-edge" d="M 28,58 Q 62,82 102,82" />
+    <circle cx="28" cy="58" r="3.5" class="base-node" />
+    <circle cx="66" cy="28" r="3.5" class="base-node" />
+    <circle cx="74" cy="72" r="3.5" class="base-node" />
+    <circle cx="102" cy="82" r="3.5" class="base-node" />
+    <circle cx="130" cy="36" r="3.5" class="base-node" />
+    <circle cx="136" cy="66" r="3.5" class="base-node" />
+
+    <g class="net-fpn">
+      <path class="tract-fpn" d="M 66,28 Q 98,24 130,36" />
+      <path class="tract-fpn" d="M 130,36 Q 112,50 96,46" />
+      <circle cx="66" cy="28" r="5" class="node-fpn" />
+      <circle cx="96" cy="46" r="4" class="node-fpn" />
+      <circle cx="130" cy="36" r="5.5" class="node-fpn" />
+      <text x="90" y="144" class="tag" fill="#58a6ff">FPN · Executive</text>
     </g>
 
-    <g>
-      <line x1="32" y1="54" x2="78" y2="54" class="signal" />
-      <line x1="78" y1="54" x2="106" y2="54" class="signal" />
-      <line x1="106" y1="54" x2="146" y2="58" class="signal" />
-      <line x1="62" y1="28" x2="128" y2="36" class="signal-slow" />
-      <line x1="46" y1="80" x2="74" y2="88" class="signal-slow" />
-      <line x1="74" y1="88" x2="124" y2="78" class="signal-slow" />
+    <g class="net-lang">
+      <path class="tract-lang" d="M 74,72 Q 102,40 136,66" />
+      <circle cx="74" cy="72" r="5.2" class="node-lang" />
+      <circle cx="104" cy="53" r="3.8" class="node-lang" />
+      <circle cx="136" cy="66" r="5.2" class="node-lang" />
+      <text x="90" y="144" class="tag" fill="#a371f7">Arcuate · Language</text>
     </g>
 
-    <circle cx="32" cy="54" r="4" class="n1" />
-    <circle cx="46" cy="80" r="3.8" class="n2" />
-    <circle cx="62" cy="28" r="4.2" class="n2" />
-    <circle cx="96" cy="24" r="4.2" class="n3" />
-    <circle cx="78" cy="54" r="5.5" class="n1" />
-    <circle cx="106" cy="54" r="5" class="n2" />
-    <circle cx="128" cy="36" r="4.2" class="n1" />
-    <circle cx="146" cy="58" r="4.8" class="n3" />
-    <circle cx="124" cy="78" r="4" class="n2" />
-    <circle cx="74" cy="88" r="4" class="n3" />
-    <circle cx="71" cy="112" r="3.2" class="n1" />
+    <g class="net-vis">
+      <path class="tract-vis" d="M 28,58 Q 44,38 66,28" />
+      <path class="tract-vis" d="M 28,58 Q 62,82 102,82" />
+      <circle cx="28" cy="58" r="5.5" class="node-vis" />
+      <circle cx="66" cy="28" r="4.5" class="node-vis" />
+      <circle cx="102" cy="82" r="4.5" class="node-vis" />
+      <text x="90" y="144" class="tag" fill="#3fb950">V1 → Dorsal / Ventral</text>
+    </g>
   </g>
 </svg>
