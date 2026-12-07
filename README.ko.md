@@ -4,9 +4,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-ko-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-ko-light.svg" />
-    <img alt="안주강 — 심리학, 인지과학, AI 워크플로우" src="assets/banner-ko-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-ko-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-ko-light.svg?v=2" />
+    <img alt="안주강 — 심리학, 인지과학" src="assets/banner-ko-light.svg?v=2" width="100%" />
   </picture>
 </p>
 

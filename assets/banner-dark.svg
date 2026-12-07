@@ -525,7 +525,7 @@
       <circle cx="100.0" cy="21.1" r="2.9" fill="#79c0ff" />
       <circle cx="187.9" cy="22.1" r="2.9" fill="#58a6ff" />
       <circle cx="136.9" cy="109.1" r="2.9" fill="#79c0ff" />
-      <text x="134" y="198" class="tag" fill="#58a6ff">128-ch · FPN · Executive</text>
+      <text x="134" y="198" class="tag" fill="#58a6ff">FPN · Executive</text>
     </g>
     <g class="net-2">
       <line class="tract-local" stroke="#d2a8ff" x1="133.7" y1="120.9" x2="119.6" y2="115.4" />
@@ -629,7 +629,7 @@
       <circle cx="136.9" cy="109.1" r="2.9" fill="#a371f7" />
       <circle cx="119.0" cy="102.4" r="2.9" fill="#d2a8ff" />
       <circle cx="214.6" cy="75.7" r="2.9" fill="#a371f7" />
-      <text x="134" y="198" class="tag" fill="#a371f7">128-ch · Language (Dual-Stream)</text>
+      <text x="134" y="198" class="tag" fill="#a371f7">Language · Dual-Stream</text>
     </g>
     <g class="net-3">
       <line class="tract-local" stroke="#7ee787" x1="44.9" y1="77.3" x2="58.6" y2="81.8" />
@@ -725,7 +725,7 @@
       <circle cx="19.1" cy="94.6" r="2.9" fill="#7ee787" />
       <circle cx="54.9" cy="67.6" r="2.9" fill="#3fb950" />
       <circle cx="39.9" cy="66.1" r="2.9" fill="#7ee787" />
-      <text x="134" y="198" class="tag" fill="#3fb950">128-ch · Visual (Dorsal / Ventral)</text>
+      <text x="134" y="198" class="tag" fill="#3fb950">Visual · Dorsal / Ventral</text>
     </g>
     <g class="net-4">
       <line class="tract-local" stroke="#e3b341" x1="133.7" y1="120.9" x2="149.2" y2="129.7" />
@@ -821,7 +821,7 @@
       <circle cx="54.9" cy="67.6" r="2.9" fill="#d29922" />
       <circle cx="136.9" cy="109.1" r="2.9" fill="#e3b341" />
       <circle cx="214.6" cy="75.7" r="2.9" fill="#d29922" />
-      <text x="134" y="198" class="tag" fill="#d29922">128-ch · DMN · Default Mode</text>
+      <text x="134" y="198" class="tag" fill="#d29922">DMN · Default Mode</text>
     </g>
     <g class="net-5">
       <line class="tract-local" stroke="#ff9bce" x1="153.8" y1="83.9" x2="173.0" y2="86.3" />
@@ -908,7 +908,7 @@
       <circle cx="183.1" cy="77.8" r="2.9" fill="#f778ba" />
       <circle cx="184.5" cy="92.4" r="2.9" fill="#ff9bce" />
       <circle cx="214.6" cy="75.7" r="2.9" fill="#f778ba" />
-      <text x="134" y="198" class="tag" fill="#f778ba">128-ch · SN · Salience</text>
+      <text x="134" y="198" class="tag" fill="#f778ba">SN · Salience</text>
     </g>
   </g>
 </svg>
