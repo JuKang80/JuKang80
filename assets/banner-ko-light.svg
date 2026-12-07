@@ -20,9 +20,9 @@
 
   <rect x="1" y="1" width="838" height="182" rx="14" class="bg" />
 
-  <text x="38" y="54" class="kicker">심리학 · 인지과학 · AI 워크플로우</text>
-  <text x="38" y="96" class="name">안주강 <tspan class="handle">@JuKang80</tspan></text>
-  <text x="38" y="128" class="bio">연구 일상에서 매일 쓰는 도구와 AI 네이티브 워크플로우를 만듭니다.</text>
+  <text x="44" y="60" class="kicker">심리학 · 인지과학 · AI 워크플로우</text>
+  <text x="44" y="104" class="name">안주강 <tspan dx="6" class="handle">@JuKang80</tspan></text>
+  <text x="44" y="140" class="bio">연구 일상에서 매일 쓰는 도구와 AI 네이티브 워크플로우를 만듭니다.</text>
 
   <g transform="translate(612, 34)">
     <g class="edge">

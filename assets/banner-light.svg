@@ -21,9 +21,9 @@
   <rect x="1" y="1" width="838" height="182" rx="14" class="bg" />
 
   <!-- Editorial Left -->
-  <text x="38" y="54" class="kicker">PSYCHOLOGY · COGNITIVE SCIENCE · AI WORKFLOWS</text>
-  <text x="38" y="96" class="name">JuKang Ahn <tspan class="handle">@JuKang80</tspan></text>
-  <text x="38" y="128" class="bio">Building everyday research tools &amp; AI-native workflows.</text>
+  <text x="44" y="60" class="kicker">PSYCHOLOGY · COGNITIVE SCIENCE · AI WORKFLOWS</text>
+  <text x="44" y="104" class="name">JuKang Ahn <tspan dx="6" class="handle">@JuKang80</tspan></text>
+  <text x="44" y="140" class="bio">Building everyday research tools &amp; AI-native workflows.</text>
 
   <!-- Animated Neural Network Right -->
   <g transform="translate(612, 34)">
